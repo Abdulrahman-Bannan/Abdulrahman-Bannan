@@ -1,3 +1,4 @@
+[العربية](https://github.com/Abdulrahman-Bannan/Abdulrahman-Bannan/blob/main/README.ar.md) · **English**
 
 # Abdulrahman Bannan
 
