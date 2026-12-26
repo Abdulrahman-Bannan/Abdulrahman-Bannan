@@ -33,7 +33,7 @@ My focus is on understanding engineering fundamentals and applying theoretical k
 
 ## Engineering Projects
 
-- [Laboratory H-Bridge](https://github.com/Abdulrahman-Bannan/Laboratory-H-Bridge) — 48 V / 5 A design targets. Rev D PCB fabricated, assembly and testing pending. [Design notes](https://github.com/Abdulrahman-Bannan/Laboratory-H-Bridge/blob/main/docs/design.md) · [Arabic power-stage guide](https://github.com/Abdulrahman-Bannan/Laboratory-H-Bridge/blob/main/docs/power-stage-ar.pdf)
+- [Laboratory H-Bridge](https://github.com/Abdulrahman-Bannan/Laboratory-H-Bridge) — 48 V / 5 A design targets. Rev D PCB fabricated, assembly and testing pending. [Design notes](https://github.com/Abdulrahman-Bannan/Laboratory-H-Bridge/blob/main/docs/design.md)
 - Inductance and Saturation Current Tester
 - UC3845-Based Boost Converter
 - STM32-Based Synchronous Buck Converter
