@@ -8,11 +8,11 @@
 
 ## مشاريعي
 
-### [جسر القدرة المخبري H-Bridge](https://github.com/Abdulrahman-Bannan/Laboratory-H-Bridge/blob/main/README.ar.md)
+### [جسر القدرة الكامل (H-Bridge)](https://github.com/Abdulrahman-Bannan/H-Bridge/blob/main/README.ar.md)
 
-صمّمت هذه اللوحة لتجربة طرق مختلفة لقيادة الأحمال باستخدام متحكّم خارجي. أستهدف جهد دخل يصل إلى 48 فولت وتياراً مستمراً قدره 5 أمبير. صنعت اللوحة النحاسية للإصدار D، وما زال التجميع والاختبار بانتظاري.
+صمّمت هذه اللوحة لتجربة طرق مختلفة لقيادة الأحمال باستخدام متحكّم خارجي. أستهدف جهد دخل يصل إلى 48 فولت وتياراً مستمراً قدره 5 أمبير. صنعت اللوحة النحاسية للإصدار D، ثم اعتمدت الإصدار G للتصميم. ما زال تصنيع الإصدار G واختباره بانتظار التنفيذ.
 
-[قرارات التصميم والحسابات](https://github.com/Abdulrahman-Bannan/Laboratory-H-Bridge/blob/main/docs/design.ar.md) · [سجل التصنيع والفحص](https://github.com/Abdulrahman-Bannan/Laboratory-H-Bridge/blob/main/docs/bring-up.ar.md)
+[قرارات التصميم والحسابات](https://github.com/Abdulrahman-Bannan/H-Bridge/blob/main/docs/design.ar.md) · [سجل التصنيع والفحص](https://github.com/Abdulrahman-Bannan/H-Bridge/blob/main/docs/bring-up.ar.md)
 
 ### مشاريع أخرى
 

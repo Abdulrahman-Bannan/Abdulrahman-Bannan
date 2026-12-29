@@ -34,7 +34,7 @@ My focus is on understanding engineering fundamentals and applying theoretical k
 
 ## Engineering Projects
 
-- [Laboratory H-Bridge](https://github.com/Abdulrahman-Bannan/Laboratory-H-Bridge) — 48 V / 5 A design targets. Rev D PCB fabricated, assembly and testing pending. [Design notes](https://github.com/Abdulrahman-Bannan/Laboratory-H-Bridge/blob/main/docs/design.md)
+- [H-Bridge](https://github.com/Abdulrahman-Bannan/H-Bridge) — 48 V / 5 A design targets. I fabricated the Rev D bare board. Rev G is the current design, pending fabrication and testing. [Design notes](https://github.com/Abdulrahman-Bannan/H-Bridge/blob/main/docs/design.md)
 - Inductance and Saturation Current Tester
 - UC3845-Based Boost Converter
 - STM32-Based Synchronous Buck Converter
